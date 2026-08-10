@@ -29,7 +29,7 @@
     "event-stream": "^3.3.5",
     "express": "^4.17.1",
     "gulp": "^4.0.2",
-    "gulp-autoprefixer": "^6.1.0",
+    "gulp-autoprefixer": "^10.0.0",
     "gulp-header": "2.0.5",
     "gulp-jshint": "2.1.0",
     "gulp-nodemon": "^2.5.0",
@@ -44,7 +44,7 @@
     "node": ">=10.0.0"
   },
   "devDependencies": {
-    "cssnano": "^4.1.10",
-    "gulp-postcss": "^8.0.0"
+    "cssnano": "^8.0.5",
+    "gulp-postcss": "^10.0.0"
   }
 }
